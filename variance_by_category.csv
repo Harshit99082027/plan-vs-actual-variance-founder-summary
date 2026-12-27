@@ -1,0 +1,7 @@
+line,plan,actual,variance_inr,variance_pct
+expert_payouts,15790264.0,16220110.0,429846.0,2.7
+tooling_cloud,1366466.0,1563044.0,196578.0,14.4
+salaries,4858544.0,4875380.0,16836.0,0.3
+review_qa,3340249.0,3356168.0,15919.0,0.5
+office_admin,910977.0,911999.0,1022.0,0.1
+sales_marketing,1821955.0,1623831.0,-198124.0,-10.9

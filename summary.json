@@ -1,0 +1,23 @@
+{
+  "months": 12,
+  "plan_revenue_inr": 30365894,
+  "actual_revenue_inr": 30988659,
+  "revenue_variance_pct": 2.1,
+  "plan_margin_inr": 2277439,
+  "actual_margin_inr": 2438127,
+  "margin_variance_inr": 160688,
+  "months_below_plan_revenue": 4,
+  "soft_months_below_minus5pct": [
+    "2026-03",
+    "2026-04"
+  ],
+  "worst_category": "expert_payouts",
+  "worst_category_variance_inr": 429846,
+  "worst_category_variance_pct": 2.7,
+  "tooling_variance_pct": 14.4,
+  "payout_ratio_plan_pct": 52.0,
+  "payout_ratio_actual_pct": 52.3,
+  "last3_month_revenue_runrate_inr": 3430979,
+  "annualised_runrate_inr": 41171748,
+  "founder_action": "Cap tooling/cloud growth and re-price soft-month expert bench time; payouts, not salaries, drive margin variance."
+}
